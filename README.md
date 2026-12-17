@@ -45,6 +45,7 @@
 
 | 기간 | 회사 | 도메인 | 직무 |
 |---|---|---|---|
+| 2026.11 –  | **Nuvon Labs** | Health care | Product Manager |
 | 2023.11 – 2025.09 | **Paprika Data Lab** | B2B SaaS (Form Builder) | Product Manager |
 | 2022.01 – 2023.10 | **Newlink** | B2C Fintech (가상자산 거래소) | 서비스 기획 · Product Designer |
 | 2020.07 – 2021.08 | **BravePeople** | B2C Commerce | BX Designer |
