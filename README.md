@@ -84,7 +84,7 @@
 
 ## 🚀 Personal Projects
 
-### 📝 [Resumate](https://j-hyunn.github.io/portfolio/projects/resumate) — JD 맞춤 자기소개서 · 커리어 관리 서비스 `2026.10 ~ 2026.11`
+### 📝 Resumate — JD 맞춤 자기소개서 · 커리어 관리 서비스 `2026.10 ~ 2026.11`
 
 > 경력은 한 번 정리하고, **지원할 때마다 근거로 꺼내 쓰는** 커리어 관리 서비스.
 > 경력직 이직자가 경력 · 프로젝트를 STAR로 정리해 두면, 공고 원문과 커리어 데이터를 근거로 인사이트와 자기소개서를 만듭니다.
@@ -98,11 +98,11 @@
 
 `Next.js` `Supabase` `OpenAI` `Gemini` `Claude` `Vercel`
 
-📄 [PRD · TRD · AI 기능 명세 · 데이터 모델 문서 보기](https://j-hyunn.github.io/portfolio/projects/resumate)
+[View detail](https://j-hyunn.github.io/portfolio/projects/resumate)
 
 <br/>
 
-### 🎤 [Replai](https://j-hyunn.github.io/portfolio/projects/replai) — AI 맞춤 이력서 · 모의면접 서비스 `2026.03 ~ 2026.08`
+### 🎤 Replai — AI 맞춤 이력서 · 모의면접 서비스 `2026.03 ~ 2026.08`
 
 > "내 서류를 읽은 AI가 면접관이 되면 안 되나?"라는 질문에서 시작한 서비스.
 > 하나의 마스터 이력서로 회사별 제출용 이력서를 만들고, 그 이력서를 읽은 AI 면접관과 모의면접까지 이어서 진행합니다.
@@ -116,7 +116,7 @@
 
 `Next.js` `Google ADK` `Gemini` `Supabase` `Vercel`
 
-📄 [PRD · TRD · AI 기능 명세 · 데이터 모델 문서 보기](https://j-hyunn.github.io/portfolio/projects/replai)
+[View detail](https://j-hyunn.github.io/portfolio/projects/replai)
 
 ---
 
