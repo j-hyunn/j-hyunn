@@ -60,7 +60,7 @@
 
 <br/>
 
-### ⚾ [Playball](https://j-hyunn.github.io/portfolio/projects/playball) — KBO 티켓팅 플랫폼 `2026.01 – 2026.04`
+### ⚾ Playball — KBO 티켓팅 플랫폼 `2026.01 – 2026.04`
 
 > "문제는 수요 부족이 아니라 **수요 분배의 비효율**이다."
 > 모두가 같은 좌석을 동시에 클릭하며 발생하는 핫스팟 경합을, 선호 기반 **블록 추천 + 연석 자동배정**으로 해소한 과정 통합 프로젝트. (14인 팀 / Product Manager)
