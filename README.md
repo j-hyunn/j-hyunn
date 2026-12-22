@@ -71,7 +71,7 @@
 - **AI 봇 방어** — 마우스 궤적 기반 위험 등급(T0~T3) + VQA(위치·타이밍 동시 충족) 관문. 직접 AI 공격 에이전트를 만들어 방어 체계를 역검증
 - **측정 구조를 먼저 설계** — 추천 ON/OFF 태그로 분산 효과를 부하테스트에서 수치로 증명
 
-📄 [PRD · BRD · 기능 명세 · 운영 정책 문서 보기](https://j-hyunn.github.io/portfolio/projects/playball)
+[view detail >](https://j-hyunn.github.io/portfolio/projects/playball)
 
 <br/>
 
@@ -98,7 +98,7 @@
 
 `Next.js` `Supabase` `OpenAI` `Gemini` `Claude` `Vercel`
 
-[View detail](https://j-hyunn.github.io/portfolio/projects/resumate)
+[view detail >](https://j-hyunn.github.io/portfolio/projects/resumate)
 
 <br/>
 
@@ -116,7 +116,7 @@
 
 `Next.js` `Google ADK` `Gemini` `Supabase` `Vercel`
 
-[View detail](https://j-hyunn.github.io/portfolio/projects/replai)
+[view detail >](https://j-hyunn.github.io/portfolio/projects/replai)
 
 ---
 
